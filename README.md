@@ -25,7 +25,6 @@ I enjoy building web applications using Angular, Java, Spring Boot, HTML, CSS, J
 - GitHub
 - VS Code
 - IntelliJ IDEA
-- 
 
 ## 📚 Certifications
 
